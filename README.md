@@ -1,5 +1,4 @@
-
-# [Your Full Name] — Developer Portfolio
+# Khushi-yadav8 — Developer Portfolio
 
 > B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
 
@@ -11,11 +10,11 @@
 
 |------------|-------------|------------|--------|
 
-| [cse103-lab-LAB3](https://github.com/[username]/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting |
+| [cse103-lab-LAB3](https://github.com/Khushi-yadav8/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting |
 
 Git, Python, Bash | Active |
 
-| [developer-portfolio](https://github.com/[username]/developer-portfolio) | This portfolio index | Markdown | Active
+| [developer-portfolio](https://github.com/Khushi-yadav8/developer-portfolio) | This portfolio index | Markdown | Active
 
 |
 
@@ -30,12 +29,4 @@ Linux / Bash [████░░░░░░] 40%
 Git / GitHub [█████░░░░░] 50%
 
 ---
-
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
 
