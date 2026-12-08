@@ -1,0 +1,13 @@
+LINUX SYSTEM PROFILE 
+
+The following commands are used to retrieve system information.
+
+1. whoami - Displays current username.
+2. hostname - Displays computer hostname.
+3. pwd - Displays computer hostname.
+4. uname -a - Displays LInux kernel information.
+5. lscpu - Displays CPU information.
+5. free -h - Displays memory informatin.
+7. df -h - displays disk usage.
+8. uptime - dislays system uptime.
+9. ip addr - displays network information.
